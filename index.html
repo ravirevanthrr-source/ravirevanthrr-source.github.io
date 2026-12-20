@@ -1,0 +1,557 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#2374cd">
+<meta name="description" content="I’m Ravi Revanth, a PLM Manager at Fictiv Technologies. I lead engineering change reviews and coordinate product lifecycle management for 12 customer programs.">
+<title>Ravi Revanth — PLM Manager</title>
+<script>
+  // Before the browser can scroll to a stale section fragment, reset ordinary
+  // visits and reloads. Explicit links to individual studies stay shareable.
+  history.scrollRestoration = 'manual';
+  const opening = performance.getEntriesByType('navigation')[0];
+  if (location.hash && location.hash !== '#home' &&
+      (opening?.type === 'reload' || !['#arena','#change','#systems'].includes(location.hash))) {
+    history.replaceState(null, '', location.pathname + location.search + '#home');
+  }
+</script>
+<link rel="preload" as="image" href="ravi-rooftop.png">
+<link rel="stylesheet" href="exhibits.css">
+<link rel="stylesheet" href="site.css">
+<script src="sky.js" defer></script>
+<script src="illustrations.js" defer></script>
+<script src="motion.js" defer></script>
+<script src="interactions.js" defer></script>
+<script src="portrait.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#work">Skip to selected work</a>
+<svg class="defs" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14m-7-7 7 7-7 7"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="3"/><path d="M15 8V6a3 3 0 0 0-3-3H6a3 3 0 0 0-3 3v6a3 3 0 0 0 3 3h2"/></symbol>
+    <linearGradient id="tower"><stop stop-color="#7896bd"/><stop offset=".35" stop-color="#bdcfe1"/><stop offset=".72" stop-color="white"/><stop offset="1" stop-color="#ecf5ff"/></linearGradient>
+    <linearGradient id="wing"><stop stop-color="#839dc0"/><stop offset=".51" stop-color="#e3f1ff"/><stop offset="1" stop-color="white"/></linearGradient>
+    <radialGradient id="hub" cx=".76" cy=".32"><stop stop-color="#fff"/><stop offset=".65" stop-color="#e7f1ff"/><stop offset="1" stop-color="#96abc4"/></radialGradient>
+    <g id="blade"><path fill="url(#wing)" d="M-3 0L-3.5-14C-4-28-8-38-6-57Q-2-107 5-177Q6-183 7-178L6-49Q5-28 3-16L3 0Z"/><path fill="#fff" opacity=".7" d="M-1-41L6-179 5-70 3-30Z"/></g>
+    <g id="stand"><path d="M-5 2L-10 300H10L5 2Z" fill="url(#tower)"/><path d="M-19-6q0-3 4-3L2-8V7L-18 5Z" fill="url(#tower)"/><path d="M-15-9v-4m7 4v-6" stroke="#d6e6f6" stroke-width="1.5"/></g>
+    <g id="rotor"><use href="#blade"/><use href="#blade" transform="rotate(120)"/><use href="#blade" transform="rotate(240)"/><circle r="9" fill="url(#hub)"/></g>
+  </defs>
+</svg>
+<header class="dock">
+  <a class="brand" aria-label="Ravi Revanth, home" href="#home"><span class="avatar"><img src="portrait.jpg" alt=""></span>Ravi</a>
+  <nav aria-label="Main" id="menu">
+    <a href="#work">Work</a><a href="#about">About</a><a href="#resume">Resume</a><a href="#contact">Contact <svg class="icon ne" aria-hidden="true"><use href="#arrow"/></svg></a>
+  </nav>
+  <button class="motion" title="Pause motion" aria-label="Pause motion"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12m6-12v12"/><path d="M8 5v14l11-7Z"/></svg></button>
+  <button class="menu" aria-label="Menu" aria-controls="menu" aria-expanded="false"><i></i><i></i><i></i></button>
+</header>
+<main><div id="overview">
+  <section id="home" class="hero" aria-labelledby="name">
+    <div class="sky" aria-hidden="true"><canvas width="900" height="480" id="vapor"></canvas></div>
+    <div class="farm" aria-hidden="true">
+      <svg class="turbine mainmill" viewBox="-190 -190 380 490" style="--phase:-1s;--time:22s"><use href="#stand"/><g transform="matrix(.86 .04 0 1 2 0)"><g class="spin"><use href="#rotor"/></g></g></svg>
+      <svg class="turbine middlemill" viewBox="-190 -190 380 490" style="--phase:-4s;--time:20s"><use href="#stand"/><g transform="matrix(.86 .04 0 1 2 0)"><g class="spin"><use href="#rotor"/></g></g></svg>
+      <svg class="turbine farm-left" viewBox="-190 -190 380 490" style="--phase:-7s;--time:18s"><use href="#stand"/><g transform="matrix(.86 .04 0 1 2 0)"><g class="spin"><use href="#rotor"/></g></g></svg>
+      <svg class="turbine far-left" viewBox="-190 -190 380 490" style="--phase:-10s;--time:16s"><use href="#stand"/><g transform="matrix(.86 .04 0 1 2 0)"><g class="spin"><use href="#rotor"/></g></g></svg>
+      <svg class="turbine farm-right" viewBox="-190 -190 380 490" style="--phase:-13s;--time:14s"><use href="#stand"/><g transform="matrix(.86 .04 0 1 2 0)"><g class="spin"><use href="#rotor"/></g></g></svg>
+    </div>
+    <div class="portrait-plane">
+
+      <svg class="hero-photo" viewBox="0 0 1254 1254" role="img" aria-label="Illustration of me, Ravi Revanth, working on a laptop above a wind farm">
+        <defs>
+          <!-- One shared texture. The collar and the laptop stay on the fixed layer. -->
+          <image id="rooftop-print" width="1254" height="1254" href="ravi-rooftop.png"/>
+          <clipPath id="seated-body">
+            <path d="M0 0H598V307H726L775 261L817 198L847 216L854 230L856 239L899 230V0H1254V1254H0Z"/>
+          </clipPath>
+          <clipPath id="head-outline">
+            <path d="M617 17H893V233L855 237L837 214Q831 257 805 289Q784 310 756 314Q735 315 725 304L617 299Z"/>
+          </clipPath>
+          <filter id="lid-softness" x="-25%" y="-50%" width="150%" height="200%">
+            <feGaussianBlur stdDeviation=".72"/>
+          </filter>
+          <linearGradient id="lid-skin" x1="0" x2="0" y1="0" y2="1">
+            <stop stop-color="#54342a"/><stop offset=".57" stop-color="#98664e"/><stop offset="1" stop-color="#694234"/>
+          </linearGradient>
+          <!-- The foreground screen and the edge of the keyboard occlude the fingertips. -->
+          <clipPath id="keyboard-space">
+            <path d="M656 530L677.5 592L742 599.5L777 603L840 605L840 514Z"/>
+          </clipPath>
+          <linearGradient id="collar-shadow" x1="0" x2="1" y1="0" y2="0">
+            <stop stop-color="#778ba8"/><stop offset=".49" stop-color="#495670"/><stop offset=".6" stop-color="#473a39"/><stop offset="1" stop-color="#593528"/>
+          </linearGradient>
+          <linearGradient id="key-shadow" x1="0" x2="0" y1="0" y2="1">
+            <stop stop-color="#6f4334"/><stop offset=".51" stop-color="#381b17"/><stop offset=".88" stop-color="#130f13"/>
+          </linearGradient>
+          <clipPath id="wrist-outline">
+            <path d="M664.5 558Q674 552 688 552Q698 549 712 553L755 562L808 548L821 546V606L754 601Q731 594 721 582L694 574L674 585Z"/>
+          </clipPath>
+          <clipPath id="far-finger">
+            <path d="M664.8 558Q676 552 688 552Q698 550 707 553Q725 557 736 565Q717 568 696 565Q680 563 669.8 574Z"/>
+          </clipPath>
+          <clipPath id="middle-finger">
+            <path d="M670.1 574Q679 563 686 561Q695 558 707 561Q719 563 729 570Q712 570 705 571Q695 573 676 590Z"/>
+          </clipPath>
+          <clipPath id="near-finger">
+            <path d="M678 591Q684 584 701 573Q711 568 723 571Q742 574 746 593Q734 593 725 589Q715 590 709 586Q697 594 689 594Q675 594 678 591Z"/>
+          </clipPath>
+          <linearGradient id="wrist-fade">
+            <stop offset=".7" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/>
+          </linearGradient>
+          <mask id="wrist-blend" maskUnits="userSpaceOnUse" x="640" y="510" width="181" height="100" style="mask-type:alpha">
+            <rect x="640" y="510" width="181" height="100" fill="url(#wrist-fade)"/>
+          </mask>
+          <!-- Continue the roof along its vanishing line on wide screens. -->
+          <linearGradient id="siding" x1="0" y1="0" x2=".6" y2="1">
+            <stop stop-color="#fffcf7"/><stop offset=".24" stop-color="#efeff1"/>
+            <stop offset=".56" stop-color="#cbd7e3"/><stop offset="1" stop-color="#b0cadf"/>
+          </linearGradient>
+          <linearGradient id="rim" x2=".25" y2="1">
+            <stop stop-color="white"/><stop offset=".6" stop-color="#fffcf5"/><stop offset="1" stop-color="#d2d9e6"/>
+          </linearGradient>
+          <linearGradient id="roof-mist" gradientUnits="userSpaceOnUse" x1="0" y1="740" x2="0" y2="1252">
+            <stop stop-color="white"/><stop offset=".4" stop-color="white" stop-opacity=".81"/>
+            <stop offset=".83" stop-color="white" stop-opacity=".15"/><stop offset="1" stop-color="white" stop-opacity="0"/>
+          </linearGradient>
+          <mask id="roof-edge" maskUnits="userSpaceOnUse" x="-10" y="0" width="4200" height="1254" style="mask-type:alpha">
+            <rect width="4200" height="1254" fill="url(#roof-mist)"/>
+            <!-- Keep the foreground sharp while the facade recedes into mist. -->
+            <path fill="white" d="M365 728L357 781L329 1001L339 1052L330 1085L286 1115Q253 1133 271 1167Q296 1181 396 1153L469 1134L469 1103L459 1096L467 1071L466 1038L472 1015L465 979L493 836L523 789L513 1030L509 1050L511 1090L473 1143Q451 1172 478 1178L565 1189Q601 1192 619 1150L626 1116L623 1090L644 1048L656 964L686 872L707 749L707 728Z"/>
+          </mask>
+        </defs>
+        <g mask="url(#roof-edge)">
+          <path d="M1251 559L3050 26H4200V1254H1251Z" fill="url(#siding)"/>
+          <path d="M1251 558L3050 25H4200V90H3050L1251 610Z" fill="url(#rim)" stroke="white" stroke-width="4"/>
+          <path d="M1251 609L3050 89H4200M1255 609L1271 1254M1696 481L1716 1254M2270 315L2298 1254" fill="none" stroke="#685f5e" stroke-opacity=".65" stroke-width="6"/>
+          <path d="M1251 615L3050 95H4200M1260 612L1276 1254M1701 484L1721 1254M2275 318L2303 1254" fill="none" stroke="white" stroke-width="4"/>
+          <use class="seated" href="#rooftop-print"/>
+        </g>
+        <g class="portrait-joints" display="none">
+          <path d="M726 306L735 296L776 301L760 314L754 316Q737 315 726 306" fill="url(#collar-shadow)"/>
+          <g class="head">
+            <use href="#rooftop-print" clip-path="url(#head-outline)"/>
+            <g transform="translate(698.3 206.7) rotate(-13)" filter="url(#lid-softness)">
+              <path class="lid" fill="url(#lid-skin)"/>
+              <path class="lash" fill="none" stroke="#301b19" stroke-width="1.55" stroke-linecap="round"/>
+            </g>
+            <g transform="translate(747.8 194) rotate(-11) scale(1.18 1.02)" filter="url(#lid-softness)">
+              <path class="lid" fill="url(#lid-skin)"/>
+              <path class="lash" fill="none" stroke="#351e18" stroke-width="1.6" stroke-linecap="round"/>
+            </g>
+          </g>
+          <g clip-path="url(#keyboard-space)">
+            <!-- The keys and contact shadow remain under the moving fingers. -->
+            <path d="M673 587Q699 563 724 581L743 601L675 595Z" fill="url(#key-shadow)"/>
+            <path d="M676 591L687 592M690 592L702 593M705 594L718 595" stroke="#312d35" stroke-width="1.1"/>
+            <g mask="url(#wrist-blend)">
+              <g class="hand">
+                <use href="#rooftop-print" clip-path="url(#wrist-outline)"/>
+                <g class="fingertip"><use href="#rooftop-print" clip-path="url(#far-finger)"/></g>
+                <g class="fingertip"><use href="#rooftop-print" clip-path="url(#middle-finger)"/></g>
+                <g class="fingertip"><use href="#rooftop-print" clip-path="url(#near-finger)"/></g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </div>
+    <div class="hero-copy">
+      <h1 id="name" aria-label="Hi, I’m Ravi Revanth, PLM Manager"><span class="greeting"><span class="wave" aria-hidden="true">👋</span> Hi, I’m <b>Ravi Revanth</b></span>
+        <span class="role"><span class="letters"><span>P</span><span>L</span><span>M</span></span> <span class="script"><span class="sr">Manager</span>
+        <svg viewBox="0 0 553 160" aria-hidden="true" class="pen" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+          <path pathLength="1" d="M13 45Q33 23 27 45L11 93Q45 44 59 41C73 36 44 88 50 85C65 69 91 32 99 41S76 94 93 93Q103 93 117 79"/>
+          <path pathLength="1" d="M159 47C151 30 110 60 111 87C113 101 134 83 160 46C139 103 159 95 180 76"/>
+          <path pathLength="1" d="M194 40L174 91C191 65 228 27 234 40C236 48 211 89 224 90Q232 92 249 74"/>
+          <path pathLength="1" d="M292 43C279 26 236 62 245 84C250 96 276 64 293 42C275 89 285 102 316 68"/>
+          <path pathLength="1" d="M358 43C347 22 301 60 309 83C315 97 356 43 361 37C349 86 330 154 298 150C262 142 352 94 383 64"/>
+          <path pathLength="1" d="M384 67C433 56 419 15 394 43C367 74 379 107 429 71L442 39L426 88C450 50 473 28 493 41Q503 45 514 38"/>
+          <path class="flourish" pathLength="1" stroke-width="4" d="M385 116Q450 99 538 106Q488 108 446 121"/>
+        </svg></span></span>
+      </h1>
+      <p>I lead engineering change reviews and manage product data at <strong>Fictiv Technologies.</strong></p>
+      <a class="pill white" href="#work"><span>Explore my work</span><svg class="icon down" aria-hidden="true"><use href="#arrow"/></svg></a>
+    </div>
+    <div class="mist" aria-hidden="true"></div>
+    <div class="hero-base"><span><i></i> Product lifecycle management</span><a href="#intro">Scroll to explore <svg class="icon down" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+  </section>
+<section id="intro" class="intro container">
+  <p class="section-label rise">What I do</p>
+  <h2 class="statement">I help manufacturing teams manage the parts, drawings, and revisions behind a product. At Fictiv, I coordinate PLM for 12 customer programs, including Fortune&nbsp;500 accounts.</h2>
+  <div class="figures">
+    <a class="rise" href="#resume"><b><span data-count="6">6</span></b><span><strong>Years of experience</strong> in manufacturing, semiconductor equipment, and wind energy.</span><svg class="icon ne" aria-hidden="true"><use href="#arrow"/></svg></a>
+    <a class="rise" href="#arena"><b>~<span data-count="60">60</span>%</b><span><strong>Less processing time</strong> per part after I redesigned the Arena rollout.</span><svg class="icon ne" aria-hidden="true"><use href="#arrow"/></svg></a>
+    <a class="rise" href="#change"><b><span data-count="50">50</span>–<span data-count="100">100</span></b><span><strong>Engineering changes</strong> per month in the process where I lead Change Control Board reviews.</span><svg class="icon ne" aria-hidden="true"><use href="#arrow"/></svg></a>
+  </div>
+</section>
+<section id="work" class="work">
+  <div class="section-top container"><p class="section-label rise">Selected work</p><h2 class="headline rise">Inside my work.</h2><p class="sub rise">How I approach automation, change control, and production readiness at Fictiv.</p></div>
+  <div class="stack">
+   
+   <article class="project arena" style="--tone:#9fefff;--order:0">
+    <a href="#arena" class="cover" id="open-arena" aria-label="Read case study, Arena PLM automation">
+      <div class="cover-copy">
+        <span class="chapter"><span>01</span>Arena PLM automation</span>
+        <h3>From 8 minutes<br>to about 3.3.</h3>
+        <p>I led the redesign of Fictiv’s 11-step Arena rollout, cutting bill of materials processing time per part by about 60%.</p><span class="pill white"><span>Read case study</span><svg class="icon ne" aria-hidden="true"><use href="#arrow"/></svg></span>
+      </div>
+      <div class="cover-art" aria-hidden="true"><div class="model-art" data-model="arena"></div><small>Illustration &nbsp; / &nbsp; Exploded assembly</small></div>
+    </a>
+   </article>
+   <article class="project change" style="--tone:#ffdeac;--order:1">
+    <a href="#change" class="cover" id="open-change" aria-label="Read case study, Engineering change control">
+      <div class="cover-copy">
+        <span class="chapter"><span>02</span>Engineering change control</span>
+        <h3>From request<br>to release.</h3>
+        <p>I introduced Engineering Change Requests at Fictiv and designed the review matrix for a process covering 50–100 changes a month.</p><span class="pill white"><span>Read case study</span><svg class="icon ne" aria-hidden="true"><use href="#arrow"/></svg></span>
+      </div>
+      <div class="cover-art" aria-hidden="true"><div class="model-art" data-model="change"></div><small>Illustration &nbsp; / &nbsp; Revision comparison</small></div>
+    </a>
+   </article>
+   <article class="project systems" style="--tone:#cfc2ff;--order:2">
+    <a href="#systems" class="cover" id="open-systems" aria-label="Read case study, Production readiness">
+      <div class="cover-copy">
+        <span class="chapter"><span>03</span>Production readiness</span>
+        <h3>From Arena<br>to NetSuite.</h3>
+        <p>I own the transfer of released item and manufacturing partner data from Arena PLM to NetSuite for order execution.</p><span class="pill white"><span>Read case study</span><svg class="icon ne" aria-hidden="true"><use href="#arrow"/></svg></span>
+      </div>
+      <div class="cover-art" aria-hidden="true"><div class="model-art" data-model="systems"></div><small>Illustration &nbsp; / &nbsp; Product data layers</small></div>
+    </a>
+   </article>
+  </div>
+</section>
+<section id="about" class="about container">
+  <figure class="print rise"><div class="polaroid"><img src="portrait.jpg" width="800" height="1200" loading="lazy" alt="Ravi Revanth in front of a painted mural"></div></figure>
+  <div class="intro-text">
+    <p class="section-label rise">About me</p><h2 class="headline rise">My path into PLM.</h2>
+    <p class="rise">At Flextronics Technologies, I built multilevel bills of materials from finished goods down to printed circuit board assemblies. At Lam Research, I reviewed engineering changes before release.</p>
+    <p class="rise">My work at Genpact India took me into wind energy. I managed product data for wind turbine blade variants for LM Wind Power (GE Vernova). Today, I lead change reviews and improve how teams handle product data at Fictiv.</p>
+    <a class="line-link" href="#contact">Get in touch <svg class="icon ne" aria-hidden="true"><use href="#arrow"/></svg></a>
+  </div>
+</section>
+<section id="resume" class="resume-section container">
+  <div class="section-top"><p class="section-label rise">My resume</p><h2 class="headline rise">Where I’ve worked.</h2><a class="pill blue" download="Ravi Revanth - PLM Manager Resume.pdf" href="Ravi%20Revanth%20-%20PLM%20Manager%20Resume.pdf"><span>Download CV</span><svg class="icon " aria-hidden="true"><use href="#download"/></svg></a></div>
+  <div class="career">
+      <details class="rise">
+        <summary><span><strong>PLM Manager</strong><span>Fictiv Technologies</span><small class="role-highlight">I led Arena automation and introduced Engineering Change Requests.</small></span><span class="date">Aug 2025 – Present</span></summary>
+        <p>I coordinate PLM work for <strong>12 customer programs</strong>, including Fortune 500 accounts. I’m the primary PLM contact for seven groups across sales, program management, logistics, and quality. I use capacity planning and KPI reporting to align engineering, quality, and manufacturing teams.</p>
+        <h3>Arena PLM rollout and automation</h3>
+        <ul>
+          <li>I initiated and led the redesign of the 11-step Arena rollout with backing from management and the AI director. I cut BOM processing time from <strong>8 minutes to about 3.3 minutes per part</strong>.</li>
+          <li>I reduced drawing data extraction time by 77% with AI assistance and cut upload time by 75% with consolidated CSV imports.</li>
+          <li>I increased capacity to <strong>one BOM of 100+ parts per day</strong>. PLM staffing needs fell from 6–7 people to 3.</li>
+          <li>I supported user acceptance testing (UAT) for item, BOM, and change workflows in Arena and NetSuite. I trained Arena users to create items, build BOMs, and import CSV files.</li>
+        </ul>
+        <h3>Engineering change control and production readiness</h3>
+        <ul>
+          <li>I introduced Engineering Change Requests (ECRs) and linked them to the change order workflow.</li>
+          <li>I designed the review matrix for the Change Control Board (CCB). I lead CCB reviews as part of a process that governs <strong>50–100 engineering changes per month</strong>.</li>
+          <li>I wrote the procedure defining file owners and handoff criteria from intake to production kickoff. I built an automated audit to flag missing files, unassigned suppliers, and change order mismatches.</li>
+          <li>I proposed rules for updating open sales, purchase, and work orders based on changes to form, fit, function, or the BOM to reduce the risk of building to the wrong revision.</li>
+        </ul>
+        <h3>Capacity planning and order execution</h3>
+        <ul>
+          <li>I modeled staffing needs from deployment, order, and change request volumes. I prioritized Arena data verification for automation after finding it accounted for <strong>41–51% of PLM time</strong>.</li>
+          <li>I measured order kickoff at 3–4 days against a 24-hour target and identified where partner setup and pricing still required manual work.</li>
+          <li>I built a leadership dashboard for file readiness, unique part counts, and NetSuite order conversion.</li>
+          <li>I own the transfer of released item and manufacturing partner data from Arena to NetSuite for order execution. I help Quality resolve dimensional inspection and nonconformance reports.</li>
+        </ul>
+      </details>
+      <details class="rise">
+        <summary><span><strong>Senior Engineer, PDM Consultant</strong><span>Genpact India, serving LM Wind Power (GE Vernova)</span><small class="role-highlight">I managed bills of materials for wind turbine blade variants and led daily planning for up to 10 people.</small></span><span class="date">Feb 2023 – Jul 2025</span></summary>
+        
+        <ul>
+          <li>I managed engineering, manufacturing, and configurable BOMs for wind turbine blade variants. I maintained part master data and helped prevent incorrect orders caused by manufacturing BOM errors.</li>
+          <li>I led daily planning meetings for <strong>up to 10 people</strong>, matching workloads to available resources and resolving operational issues.</li>
+          <li>I helped users resolve engineering change and data issues in Siemens Teamcenter 13 and Microsoft Dynamics AX 2012. I wrote test scenarios and ran user acceptance testing for Teamcenter enhancements.</li>
+          <li>I maintained Critical to Quality and Certificate Basic Data for blade variants. I validated item identifiers, classifications, procurement categories, and traceability against business standards.</li>
+        </ul>
+      </details>
+      <details class="rise">
+        <summary><span><strong>Engineering Change Analyst</strong><span>Lam Research</span><small class="role-highlight">I reviewed engineering changes for compliance and coordinated cross-functional approvals.</small></span><span class="date">Mar 2022 – Feb 2023</span></summary>
+        <ul>
+          <li>I reviewed change requests, Engineering Change Orders (ECOs), and drawings for compliance before release. I monitored the efficiency of the change order workflow.</li>
+          <li>I coordinated approvals across Engineering, Manufacturing, Procurement, and Quality to keep changes on schedule. I coached product engineers on writing complete change requests.</li>
+        </ul>
+      </details>
+      <details class="rise">
+        <summary><span><strong>Technician Engineer</strong><span>Flextronics Technologies</span><small class="role-highlight">I processed 100+ change orders per month and built multilevel bills of materials.</small></span><span class="date">Oct 2020 – Mar 2022</span></summary>
+        <ul>
+          <li>I processed <strong>100+ change orders per month</strong> in Oracle Agile PLM. I handled deviations and Requests for Action for new product introduction (NPI) and sustaining products.</li>
+          <li>I created parts, documents, and multilevel BOMs from finished goods to printed circuit board assemblies. I managed lifecycle status, manufacturer part number updates, and alternate parts.</li>
+          <li>I tracked aging change orders and deviations, resolved BAAN ERP errors, and trained new team members on PLM workflows.</li>
+        </ul>
+      </details>
+    </div>
+  <div class="qual"><div class="qual-label"><p class="section-label rise">Core skills</p><h2 class="headline rise">What I work with.</h2></div>
+  <div class="skills">
+      <article class="rise"><h3>Engineering change and product data</h3><ul><li>Engineering change management (ECR, ECO, ECN)</li><li>Change Control Board (CCB) reviews</li><li>Revision control</li><li>Item master data</li><li>Engineering and manufacturing BOMs</li><li>Configurable BOMs</li></ul></article>
+      <article class="rise"><h3>Project delivery and improvement</h3><ul><li>Capacity and resource planning</li><li>KPI and SLA reporting</li><li>Stakeholder coordination</li><li>Handoff procedures</li><li>User acceptance testing and rollout training</li><li>Workflow automation</li></ul></article>
+      <article class="rise"><h3>PLM and business systems</h3><ul><li>Arena PLM</li><li>Siemens Teamcenter 13</li><li>Oracle Agile PLM</li><li>ENOVIA PLM</li><li>Oracle NetSuite</li><li>Microsoft Dynamics AX</li><li class="tool-brand">Salesforce</li><li>BAAN</li><li>Sigma</li><li>Microsoft Excel</li></ul></article>
+    </div></div>
+  <div class="qual"><div class="qual-label"><p class="section-label rise">Education</p><h2 class="headline rise">What I studied.</h2></div><div class="education">
+      <article class="rise"><p class="eyebrow">B.TECH</p><h3>Electronics and Telecommunication Engineering</h3><p>Singhania University</p><strong>GPA 9.04</strong></article>
+      <article class="rise"><p class="eyebrow">DIPLOMA</p><h3>Mechatronics</h3><p>Nettur Technical Training Foundation (NTTF), Bangalore</p><strong>GPA 8.46</strong></article>
+    </div></div>
+</section>
+<footer id="contact">
+  <div class="container">
+    <p class="section-label rise">Contact</p><h2 class="headline rise">Let’s talk <span class="word-cycle" aria-hidden="true">PLM.</span><span class="sr">PLM.</span></h2>
+    <div class="contact-actions"><div class="mail"><a href="mailto:revanthravi150@gmail.com">revanthravi150@gmail.com</a><button class="copier" aria-label="Copy email address" title="Copy email address"><svg class="icon " aria-hidden="true"><use href="#copy"/></svg></button></div>
+     <a href="https://www.linkedin.com/in/ravi-revanth239" class="line-link">LinkedIn <svg class="icon ne" aria-hidden="true"><use href="#arrow"/></svg></a>
+    </div>
+    <p class="copy-status" role="status"></p>
+    <div class="signoff"><span>Ravi Revanth · PLM Manager</span><a href="#home">Back to top <svg class="icon up" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+    <div class="signature" aria-hidden="true">RAVI REVANTH</div>
+  </div>
+</footer>
+</div>
+<article class="file detail arena" id="arena" style="--tone:#9fefff" aria-labelledby="arena-title" hidden>
+    <div class="case-back"><a href="#work"><svg class="icon back" aria-hidden="true"><use href="#arrow"/></svg> All work</a><span>01 / 03</span></div>
+    <div class="file-body">
+    <header class="record-hero">
+      <div class="hero-copy">
+        <p class="eyebrow file-index"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2 1.5 8 12 14 22.5 8ZM2 12l10 6 10-6M2 16l10 6 10-6"/></svg> 01 &nbsp;/&nbsp; Arena PLM automation</p>
+        <h1 id="arena-title" tabindex="-1"><span>Faster BOM</span> <span>processing</span></h1>
+        <p class="lead">I initiated and led Fictiv’s Arena PLM automation project, cutting bill of materials (BOM) processing time per part by about 60%.</p>
+      </div>
+      <figure class="hero-model">
+        <div class="model-art" aria-hidden="true" data-model="arena"></div>
+        <figcaption>Illustrative · Exploded assembly<button type="button" class="model-toggle" data-open="Explode" data-close="Assemble" hidden><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 9l7-5 7 5M5 15l7 5 7-5"/></svg><span>Assemble</span></button></figcaption>
+      </figure>
+    </header>
+    <div class="retained">
+    <div class="wrap section">
+      <h2 class="sr-only">How I improved the Arena rollout</h2>
+      <dl class="case-brief">
+  <div><dt>Challenge</dt><dd>I needed a faster way to process a BOM, the list of parts and assemblies in a product. Each part took 8 minutes.</dd></div>
+  <div><dt>What I did</dt><dd>With backing from management and the AI director, I redesigned the 11-step rollout. I used AI to help extract drawing data and consolidated CSV imports to speed up uploads.</dd></div>
+  <div><dt>What changed</dt><dd>I cut processing time to about 3.3 minutes per part and increased daily capacity to one BOM with 100+ parts.</dd></div>
+</dl>
+      <div class="diagram-story" style="--story-travel:400px">
+      <figure class="bom-study">
+        <figcaption class="figure-title"><span class="eyebrow">Illustrative workflow</span><strong>From drawing to bill of materials</strong></figcaption>
+        <svg viewBox="0 0 540 220" aria-hidden="true" focusable="false">
+          <g class="bom-guides"><path d="M36 110h468M134 31v173m136-173v173m136-173v173"/><path d="M58 174h423M58 49h423"/></g>
+          <g class="bom-drawing">
+            <path d="M70 38h82l26 26v109H70z M152 38v26h26"/>
+            <path d="m86 100 35-17 38 17-35 18z m0 0v19l38 17 35-17v-19m-35 18v18"/>
+            <ellipse cx="123" cy="100" rx="8" ry="4"/>
+            <path d="M85 149h56m-56 9h39"/>
+          </g>
+          <g class="bom-components">
+            <path d="m218 89 48-24 52 24-48 25z m0 0v9l52 25 48-25v-9m-48 25v9"/>
+            <ellipse cx="268" cy="89" rx="13" ry="6"/>
+            <path d="m219 133 47-23 52 23-48 25z m0 0v11l51 25 48-25v-11m-48 25v11"/>
+            <path d="M245 51v22m49-22v22"/>
+          </g>
+          <g class="bom-table">
+            <path d="M360 53h107v112H360z M360 80h107M360 108h107M360 136h107 M390 80v85"/>
+            <path d="M372 66h47m-17 28h50m-50 28h50m-50 28h50m-81-56h8m-8 28h8m-8 28h8"/>
+          </g>
+          <path class="bom-route" pathLength="100" d="M178 111h38m103 0h40"/><path class="bom-fill" pathLength="100" d="M178 111h38"/><path class="bom-fill" pathLength="100" d="M319 111h40"/>
+        </svg>
+        <div class="bom-legend"><span>Engineering drawing</span><span>Part geometry</span><span>BOM records</span></div>
+        <div class="story-current" aria-hidden="true" hidden><strong></strong><p></p></div>
+      </figure>
+      <ol class="story-notes">
+        <li><strong>Engineering drawing</strong><p>I used AI to help extract data from drawings, cutting extraction time by 77%.</p></li>
+        <li><strong>Part geometry</strong><p>I’ve separated the parts in this example so you can see which components go into the assembly.</p></li>
+        <li><strong>BOM records</strong><p>I consolidated CSV imports for the Arena rollout, cutting upload time by 75%.</p></li>
+      </ol>
+      </div>
+      <p class="eyebrow section-kicker">Workflow results</p><h2>Where I saved time</h2>
+      <figure class="cycle-time cycle-dials">
+        <figcaption>BOM processing time per part</figcaption>
+        <div><svg viewBox="0 0 96 96" aria-hidden="true" focusable="false"><circle class="dial-scale" cx="48" cy="48" r="39"/><circle class="dial-value" pathLength="100" cx="48" cy="48" r="31" style="--length:100"/><path class="dial-hand" d="M48 48V30"/><circle class="dial-center" cx="48" cy="48" r="2"/></svg><span>Before automation</span><strong>8 min</strong></div>
+        <div><svg viewBox="0 0 96 96" aria-hidden="true" focusable="false"><circle class="dial-scale" cx="48" cy="48" r="39"/><circle class="dial-value" pathLength="100" cx="48" cy="48" r="31" style="--length:41.25"/><path class="dial-hand" d="M48 48l9 13"/><circle class="dial-center" cx="48" cy="48" r="2"/></svg><span>After automation</span><strong>~3.3 min</strong></div>
+        <p>I compared both times on the same eight-minute scale.</p>
+      </figure><div class="impact-grid">
+        <div class="chart">
+          <h3>Time savings by workflow step</h3>
+          <p class="chart-key"><span></span> Time reduction <span></span> Time remaining</p>
+          <div class="metric"><div><span>BOM processing per part</span><strong>~60%</strong></div><div class="track" aria-hidden="true"><i style="--value:60%"></i></div></div>
+          <div class="metric"><div><span>Drawing data extraction</span><strong>77%</strong></div><div class="track" aria-hidden="true"><i style="--value:77%"></i></div></div>
+          <div class="metric"><div><span>CSV imports</span><strong>75%</strong></div><div class="track" aria-hidden="true"><i style="--value:75%"></i></div></div>
+          <details><summary>How I saved time at each step</summary><p>I cut drawing data extraction time by 77% with AI assistance and upload time by 75% with consolidated CSV imports. Across the full process, I reduced the time per part from 8 minutes to about 3.3 minutes.</p></details>
+        </div>
+        <div class="staff"><p class="eyebrow">PLM staffing needs</p><p class="staff-value">6–7 <span>→</span> 3</p><p>I modeled staffing needs using deployment, order, and change request volumes. After the redesign, the work required 3 people, down from 6–7.</p></div>
+      </div>
+    </div>
+  </div><div class="wrap stats" aria-label="How I plan PLM work at Fictiv">
+    <div><strong>12</strong><span>I coordinate PLM for 12 customer programs, including Fortune 500 accounts.</span></div>
+    <div><strong>7</strong><span>I’m the primary PLM contact for seven groups across sales, program management, logistics, and quality.</span></div>
+    <div><strong>41–51%</strong><span>I prioritized Arena data verification for automation after finding it took 41–51% of PLM time.</span></div>
+  </div>
+
+</div>
+
+    <nav aria-label="More work" class="more-work">
+      <a href="#work"><svg class="icon back" aria-hidden="true"><use href="#arrow"/></svg> All work</a>
+      <a href="#change" class="next-card change" style="--tone:#ffdeac">
+        <span class="model-art" data-model="change" aria-hidden="true"></span>
+        <span><small>Next case study</small>Engineering change control</span>
+        <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+      </a>
+    </nav>
+ </article>
+<article class="file detail change" id="change" style="--tone:#ffdeac" aria-labelledby="change-title" hidden>
+    <div class="case-back"><a href="#work"><svg class="icon back" aria-hidden="true"><use href="#arrow"/></svg> All work</a><span>02 / 03</span></div>
+    <div class="file-body">
+    <header class="record-hero">
+      <div class="hero-copy">
+        <p class="eyebrow file-index"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10a8 8 0 0 0-14-4L3 9m0-5v5h5M4 14a8 8 0 0 0 14 4l3-3m0 5v-5h-5M9 12l2 2 4-4"/></svg> 02 &nbsp;/&nbsp; Production readiness</p>
+        <h1 id="change-title" tabindex="-1"><span>Engineering</span> <span>change control</span></h1>
+        <p class="lead">At Fictiv, I designed the Change Control Board (CCB) review matrix. I lead reviews in a process that governs 50–100 engineering changes a month.</p>
+      </div>
+      <figure class="hero-model">
+        <div class="model-art" aria-hidden="true" data-model="change"></div>
+        <figcaption>Illustrative · Revision comparison<button type="button" class="model-toggle" data-open="Compare revisions" data-close="Show Rev A" hidden><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 9l7-5 7 5M5 15l7 5 7-5"/></svg><span>Show Rev A</span></button></figcaption>
+      </figure>
+    </header>
+    <dl class="case-brief">
+  <div><dt>Challenge</dt><dd>I needed to connect proposed changes to formal change orders and make clear who owned each file before production kickoff.</dd></div>
+  <div><dt>What I did</dt><dd>I introduced Engineering Change Requests (ECRs) and linked them to the change order workflow. I also wrote the procedure defining file owners and handoff criteria.</dd></div>
+  <div><dt>What I proposed</dt><dd>I proposed rules for updating open orders when a revision affects form, fit, function, or the bill of materials (BOM). My aim was to reduce the risk of building to the wrong revision.</dd></div>
+</dl>
+<div class="diagram-story" style="--story-travel:760px">
+<figure class="record-track">
+  <figcaption><span class="eyebrow">Illustrative change path</span><strong>From change request to affected orders</strong><button class="record-action track-replay" type="button" hidden>Replay track <span aria-hidden="true">↻</span></button></figcaption>
+  <ol class="track-steps">
+    <li><span class="track-node" aria-hidden="true"></span><span class="track-runner" aria-hidden="true"></span><strong>ECR</strong><small>Engineering Change Request</small></li>
+    <li><span class="track-node" aria-hidden="true"></span><span class="track-runner" aria-hidden="true"></span><strong>Assess</strong><small>Review change impact</small></li>
+    <li><span class="track-node" aria-hidden="true"></span><span class="track-runner" aria-hidden="true"></span><strong>ECO</strong><small>Engineering Change Order</small></li>
+    <li><span class="track-node" aria-hidden="true"></span><span class="track-runner" aria-hidden="true"></span><strong>CCB</strong><small>Change Control Board</small></li>
+    <li><span class="track-node" aria-hidden="true"></span><span class="track-runner" aria-hidden="true"></span><strong>Orders</strong><small>Check affected orders</small></li>
+  </ol>
+  <div class="story-current" aria-hidden="true" hidden><strong>Engineering Change Request</strong><p>I’ll start with a sample request to replace a round hole in Rev A with a slot in Rev B.</p></div>
+</figure>
+<ol class="story-notes"><li><strong>Engineering Change Request</strong><p>I’ll start with a sample request to replace a round hole in Rev A with a slot in Rev B.</p></li><li><strong>Assess impact</strong><p>I’d check how the slot affects fit and function before deciding whether to change the part.</p></li><li><strong>Engineering Change Order</strong><p>I’d document the proposed slot, the affected part and the new revision in a draft ECO.</p></li><li><strong>Change Control Board</strong><p>I’d bring the draft ECO and impact assessment to the board for review before release.</p></li><li><strong>Open orders</strong><p>I’d check which open sales, purchase, or work orders still reference the earlier revision.</p></li></ol>
+</div>
+<p class="diagram-context">In this example, I assess the impact first, then prepare an Engineering Change Order (ECO) for Change Control Board (CCB) review. Once approved, the ECO authorizes the revision. I then check which open orders it affects.</p>
+<section class="change-checkpoints" aria-labelledby="checkpoints-title">
+  <h2 id="checkpoints-title">How I check production readiness</h2>
+  <dl>
+    <div>
+      <dt><span class="eyebrow">File readiness audit</span> Intake to production kickoff</dt>
+      <dd>I built an automated audit to flag <strong>missing files</strong>, <strong>unassigned suppliers</strong>, and <strong>change order mismatches</strong> as files move from intake to production kickoff.</dd>
+    </div>
+
+  </dl>
+</section>
+<figure class="revision-study">
+  <figcaption><span class="eyebrow">Illustrative revision comparison</span><strong>How I’d compare two revisions</strong></figcaption>
+  <div class="revision-pair">
+    <div><span>Rev A</span><svg viewBox="0 0 150 90" aria-hidden="true" focusable="false"><path d="M20 24h106v43H20z M44 14v64m57-64v64" class="revision-guides"/><path d="M20 24h106v43H20z"/><circle cx="45" cy="45" r="9"/><circle cx="101" cy="45" r="9"/></svg></div>
+    <span class="revision-arrow" aria-hidden="true">→</span>
+    <div><span>Rev B</span><svg viewBox="0 0 150 90" aria-hidden="true" focusable="false"><path d="M44 14v64m57-64v64" class="revision-guides"/><path d="M20 24h106v43H20z"/><circle cx="45" cy="45" r="9"/><rect class="revision-delta" x="89" y="37" width="25" height="17" rx="8.5"/></svg></div>
+  </div>
+  <dl class="revision-criteria">
+    <div><dt>Form</dt><dd>What changed in the part’s shape?</dd></div>
+    <div><dt>Fit</dt><dd>Will the parts still fit together?</dd></div>
+    <div><dt>Function</dt><dd>Does it still perform as intended?</dd></div>
+    <div><dt>BOM</dt><dd>Did the list of parts change?</dd></div>
+  </dl>
+  <p>In this example, I’d check whether the new slot still fits the mating part. At Fictiv, I proposed using these four criteria to decide when to update open sales, purchase, and work orders.</p>
+</figure>
+<div class="field-notes">
+  <article><h2>100+</h2><p>At Flextronics Technologies, I processed 100+ change orders per month in Oracle Agile PLM.</p></article>
+  <article><h2>ECOs</h2><p>At Lam Research, I reviewed change requests, ECOs, and drawings for compliance and coordinated approvals before release.</p></article>
+  <article><h2>50–100</h2><p>At Fictiv, I lead CCB reviews as part of a process covering 50–100 engineering changes each month.</p></article>
+</div>
+
+</div>
+
+    <nav aria-label="More work" class="more-work">
+      <a href="#work"><svg class="icon back" aria-hidden="true"><use href="#arrow"/></svg> All work</a>
+      <a href="#systems" class="next-card systems" style="--tone:#cfc2ff">
+        <span class="model-art" data-model="systems" aria-hidden="true"></span>
+        <span><small>Next case study</small>Product data to production</span>
+        <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+      </a>
+    </nav>
+ </article>
+<article class="file detail systems" id="systems" style="--tone:#cfc2ff" aria-labelledby="systems-title" hidden>
+    <div class="case-back"><a href="#work"><svg class="icon back" aria-hidden="true"><use href="#arrow"/></svg> All work</a><span>03 / 03</span></div>
+    <div class="file-body">
+    <header class="record-hero">
+      <div class="hero-copy">
+        <p class="eyebrow file-index"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 3h6v5H9ZM2 16h6v5H2Zm14 0h6v5h-6ZM12 8v4M5 16v-4h14v4"/></svg> 03 &nbsp;/&nbsp; Order execution</p>
+        <h1 id="systems-title" tabindex="-1"><span>Product data</span> <span>to production</span></h1>
+        <p class="lead">At Fictiv, I own the transfer of released item and manufacturing partner data from Arena PLM to NetSuite for order execution.</p>
+      </div>
+      <figure class="hero-model">
+        <div class="model-art" aria-hidden="true" data-model="systems"></div>
+        <figcaption>Illustrative · Product data layers<button type="button" class="model-toggle" data-open="Separate layers" data-close="Stack layers" hidden><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 9l7-5 7 5M5 15l7 5 7-5"/></svg><span>Stack layers</span></button></figcaption>
+      </figure>
+    </header>
+    <dl class="case-brief">
+  <div><dt>What I found</dt><dd>I found that order kickoff took 3–4 days against a 24-hour target. I identified manual steps in partner setup and pricing.</dd></div>
+  <div><dt>What I built</dt><dd>I built a dashboard for leadership to track file readiness, unique part counts, and NetSuite order conversion.</dd></div>
+  <div><dt>How I coordinate</dt><dd>I use capacity planning and KPI reporting to align engineering, quality, and manufacturing teams. I also help Quality resolve dimensional inspection and nonconformance reports.</dd></div>
+</dl>
+<fieldset class="process"><legend>How I work with product data</legend><p class="process-hint">Select a stage to see my work on the Arena rollout and the handoff to NetSuite.</p><div class="process-interactive"><input type="radio" name="handoff" id="stage-drawing" class="stage-drawing" checked><label for="stage-drawing"><span>01</span>Drawing data</label><input type="radio" name="handoff" id="stage-bom" class="stage-bom" ><label for="stage-bom"><span>02</span>Arena PLM</label><input type="radio" name="handoff" id="stage-release" class="stage-release" ><label for="stage-release"><span>03</span>NetSuite</label><div class="process-views"><div class="process-view" data-stage="drawing"><div class="process-art"><svg class="technical " viewBox="0 0 260 220" aria-hidden="true" focusable="false"><g class="trace"><path d="M48 29h134l27 27v141H48z M182 29v27h27 M65 176h125 M65 185h58"/><path d="M84 94l65-28 38 19-66 30z M84 94v38l37 21 66-30V85 M121 115v38"/><ellipse cx="132" cy="90" rx="13" ry="6"/><ellipse cx="161" cy="88" rx="7" ry="4"/><path class="guide" d="M75 72v73m124-74v73M73 154l127-54 M93 63l-9 10m110 65l10-9"/></g></svg></div><div class="process-copy"><p class="eyebrow">Drawing data</p><h2>How I cut extraction time</h2><p>I used AI to help extract data from engineering drawings during the Arena rollout. I cut extraction time by 77%.</p></div></div><div class="process-view" data-stage="bom"><div class="process-art"><svg class="technical" viewBox="0 0 260 220" aria-hidden="true" focusable="false"><g class="trace"><path d="M47 43h166v126H47z M47 73h166m-166 32h166m-166 32h166M97 73v96m66-96v96"/><path d="M61 58h67m-67 31h23m26 0h39m27 0h23m-138 32h23m26 0h39m27 0h23m-138 32h23m26 0h39m27 0h23"/><path class="guide" d="M58 184h144M130 12v21m-8-7 8 8 8-8"/></g></svg></div><div class="process-copy"><p class="eyebrow">Arena PLM</p><img class="product-mark" src="https://www.arenasolutions.com/wp-content/plugins/arena-solutions-modules/assets/images/Arena-Logo.svg" width="100" height="32" alt="Arena logo" loading="lazy" referrerpolicy="no-referrer"><h2>How I trained Arena users</h2><p>I trained users to create items, build bills of materials (BOMs), and import CSV files. I also supported user acceptance testing for item, BOM, and change workflows in Arena and NetSuite.</p></div></div><div class="process-view" data-stage="release"><div class="process-art"><svg class="technical " viewBox="0 0 260 220" aria-hidden="true" focusable="false"><g class="trace"><path d="M54 42h97l25 25v114H54z M151 42v25h25 M74 99h47m-47 20h47m-47 20h33 M155 100h58v54h-58z M168 125l12 11 21-24"/><path class="guide" d="M175 44h23v41m-31 88h43v-9 M46 192h147"/></g></svg></div><div class="process-copy"><p class="eyebrow">NetSuite</p><img class="product-mark product-mark--netsuite" src="https://www.netsuite.com/portal/assets/netsuite-design-system/img/icons/logo.svg" width="100" height="36" alt="Oracle NetSuite logo" loading="lazy" referrerpolicy="no-referrer"><h2>What I hand off to NetSuite</h2><p>I transfer released item and manufacturing partner data from Arena for order execution. I also built a dashboard that tracks NetSuite order conversion.</p></div></div></div></div></fieldset>
+<div class="diagram-story" style="--story-travel:430px">
+<figure class="bom-hierarchy">
+  <figcaption><span class="eyebrow">Illustrative example</span><strong>How I read a multilevel BOM</strong></figcaption>
+  <ul class="bom-tree">
+    <li><span class="bom-node">Assembly</span>
+      <ul>
+        <li><span class="bom-node">Subassembly A</span>
+          <ul><li><span class="bom-node">Part A1</span></li><li><span class="bom-node">Part A2</span></li></ul>
+        </li>
+        <li><span class="bom-node">Subassembly B</span>
+          <ul><li><span class="bom-node">Part B1</span></li><li><span class="bom-node">Part B2</span></li></ul>
+        </li>
+      </ul>
+    </li>
+  </ul>
+  <div class="story-current" aria-hidden="true" hidden><strong>Assembly</strong><p>I start with the finished product. Its bill of materials (BOM) lists the assemblies and parts that go into it.</p></div>
+</figure>
+<ol class="story-notes"><li><strong>Assembly</strong><p>I start with the finished product. Its bill of materials (BOM) lists the assemblies and parts that go into it.</p></li><li><strong>Subassemblies</strong><p>I’ve split this example into two subassemblies, A and B. Each groups the parts that belong together.</p></li><li><strong>Parts</strong><p>I can trace each part to its parent. Here, A1 and A2 belong to subassembly A, while B1 and B2 belong to B.</p></li></ol>
+</div>
+<p class="diagram-context">At Flextronics Technologies, I built multilevel BOMs from finished goods down to printed circuit board assemblies. At Genpact India, serving LM Wind Power (GE Vernova), I managed engineering, manufacturing, and configurable BOMs for wind turbine blade variants. I maintained part master data and helped prevent incorrect orders caused by manufacturing BOM errors.</p>
+<figure class="record-track">
+  <figcaption><span class="eyebrow">Illustrative data path</span><strong>From a drawing to order data</strong><button class="record-action track-replay" type="button" hidden>Replay track <span aria-hidden="true">↻</span></button></figcaption>
+  <ol class="track-steps">
+    <li><span class="track-node" aria-hidden="true"></span><span class="track-runner" aria-hidden="true"></span><strong>Drawing</strong><small>Source geometry and notes</small></li>
+    <li><span class="track-node" aria-hidden="true"></span><span class="track-runner" aria-hidden="true"></span><strong>AI assistance</strong><small>Drawing data extraction</small></li>
+    <li><span class="track-node" aria-hidden="true"></span><span class="track-runner" aria-hidden="true"></span><strong>CSV import</strong><small>Consolidated files</small></li>
+    <li><span class="track-node" aria-hidden="true"></span><span class="track-runner" aria-hidden="true"></span><strong>Arena PLM</strong><small>Item and BOM records</small></li>
+    <li><span class="track-node" aria-hidden="true"></span><span class="track-runner" aria-hidden="true"></span><strong>NetSuite</strong><small>Released data for orders</small></li>
+  </ol>
+  <p>I’ve illustrated two parts of my work here. I used AI-assisted extraction and consolidated CSV imports during the Arena rollout. Separately, I own the transfer of released item and manufacturing partner data to NetSuite.</p>
+</figure>
+<figure class="product-map">
+  <figcaption><span class="eyebrow">My toolset</span><strong>Tools I use across the product lifecycle</strong></figcaption>
+  <div class="product-map-grid">
+    <div class="system-group"><h3>PLM and product data</h3><ul><li>Arena PLM</li><li>Siemens Teamcenter 13</li><li>Oracle Agile PLM</li><li>ENOVIA PLM</li></ul></div>
+    <div class="record-core"><svg viewBox="0 0 72 62" aria-hidden="true" focusable="false"><path d="M14 16h44v35H14z M20 10h44v35 M20 24h32m-32 8h32m-32 8h21"/></svg><strong>Product record</strong><small>Items · BOMs · revisions</small></div>
+    <div class="system-group"><h3>ERP and order execution</h3><ul><li>Oracle NetSuite</li><li>Microsoft Dynamics AX 2012</li><li>BAAN</li></ul></div>
+  </div>
+  <p>At Genpact India, I helped users resolve engineering change and data issues in Siemens Teamcenter 13 and Microsoft Dynamics AX 2012. I also wrote test scenarios and ran user acceptance testing for Teamcenter enhancements. At Flextronics Technologies, I processed change orders in Oracle Agile PLM and resolved BAAN ERP errors.</p>
+</figure>
+<div class="retained"><div class="wrap section">
+    <p class="eyebrow">Core skills</p><h2>What I work with</h2>
+    <div class="cards">
+      <article><h3>Engineering change and product data</h3><ul><li>Engineering change management (ECR, ECO, ECN)</li><li>Change Control Board (CCB) reviews</li><li>Revision control</li><li>Item master data</li><li>Engineering and manufacturing BOMs</li><li>Configurable BOMs</li></ul></article>
+      <article><h3>Project delivery and improvement</h3><ul><li>Capacity and resource planning</li><li>KPI and SLA reporting</li><li>Stakeholder coordination</li><li>Handoff procedures</li><li>User acceptance testing and rollout training</li><li>Workflow automation</li></ul></article>
+      <article><h3>PLM and business systems</h3><ul><li>Arena PLM</li><li>Siemens Teamcenter 13</li><li>Oracle Agile PLM</li><li>ENOVIA PLM</li><li>Oracle NetSuite</li><li>Microsoft Dynamics AX</li><li class="tool-brand">Salesforce</li><li>BAAN</li><li>Sigma</li><li>Microsoft Excel</li></ul></article>
+    </div>
+  </div></div>
+</div>
+
+    <nav aria-label="More work" class="more-work">
+      <a href="#work"><svg class="icon back" aria-hidden="true"><use href="#arrow"/></svg> All work</a>
+      <a href="#home" class="home-card" aria-label="Ravi Revanth, back to home">
+        <span class="avatar"><img src="portrait.jpg" alt=""></span>
+        <span><small>Back to home</small>Ravi Revanth</span>
+        <svg class="icon up" aria-hidden="true"><use href="#arrow"/></svg>
+      </a>
+    </nav>
+ </article>
+</main>
+<div class="particles" hidden></div>
+</body></html>
