@@ -1,10 +1,8 @@
 [![Ravi Revanth, PLM Manager. Open my portfolio.](./portfolio-cover.png)](https://ravirevanthrr-source.github.io/)
 
 <p align="center">
-  <strong><a href="https://ravirevanthrr-source.github.io/">Visit my portfolio</a></strong>
-  &nbsp; · &nbsp;
-  <a href="https://ravirevanthrr-source.github.io/Ravi%20Revanth%20-%20PLM%20Manager%20Resume.pdf">Resume (PDF)</a>
-  &nbsp; · &nbsp;
+  <strong><a href="https://ravirevanthrr-source.github.io/">Portfolio</a></strong> ·
+  <a href="https://ravirevanthrr-source.github.io/Ravi%20Revanth%20-%20PLM%20Manager%20Resume.pdf">Resume (PDF)</a> ·
   <a href="https://www.linkedin.com/in/ravi-revanth239">LinkedIn</a>
 </p>
 
