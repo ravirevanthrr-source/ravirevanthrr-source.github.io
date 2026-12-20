@@ -2,8 +2,7 @@
 
 <p align="center">
   <strong><a href="https://ravirevanthrr-source.github.io/">Portfolio</a></strong> ·
-  <a href="https://ravirevanthrr-source.github.io/Ravi%20Revanth%20-%20PLM%20Manager%20Resume.pdf">Resume (PDF)</a> ·
-  <a href="https://www.linkedin.com/in/ravi-revanth239">LinkedIn</a>
+  <a href="https://ravirevanthrr-source.github.io/Ravi%20Revanth%20-%20PLM%20Manager%20Resume.pdf">Resume (PDF)</a>
 </p>
 
 # From engineering drawings to production
@@ -23,6 +22,10 @@ I introduced Engineering Change Requests and linked them to formal change orders
 ### [03 &nbsp; Production readiness](https://ravirevanthrr-source.github.io/#systems)
 
 I manage the transfer of released item and manufacturing partner data from **Arena PLM to NetSuite**. I built an automated audit to flag missing files, unassigned suppliers, and change order mismatches. I also built a dashboard to track file readiness and order conversion.
+
+## Social
+
+[Email · revanthravi150@gmail.com](mailto:revanthravi150@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ravi-revanth239)
 
 ## Exploring the portfolio
 
