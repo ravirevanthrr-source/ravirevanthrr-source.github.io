@@ -89,7 +89,7 @@ html[data-still] .motion path+path{display:block;fill:currentColor;stroke-width:
 /* Editorial spread */
 .section-label,.eyebrow,.chapter,.case-back,.cover-art small{font-size:.79rem;text-transform:uppercase;letter-spacing:.045em;font-weight:600;line-height:1.4}
 .section-label{display:flex;align-items:center;gap:10px;color:var(--muted)}
-.section-label:before{content:"";width:19px;height:21px;background:linear-gradient(145deg,#348af0,#07469c);mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 22'%3E%3Cpath fill='black' d='M10 0 20 5 10 10 0 5Z M0 8 10 13 20 8V11L10 16 0 11Z M0 14 10 19 20 14V17L10 22 0 17Z'/%3E%3C/svg%3E") center/contain no-repeat}
+.section-icon{width:21px;height:21px;flex:none;fill:none;stroke:#1155b1;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
 .intro,.about,.resume-section,.qual{padding-block:clamp(80px,10vw,156px);border-top:1px solid var(--hair)}
 .intro{padding-top:clamp(62px,8vw,115px)}
 .statement,.headline,.cover h3,.detail h1,.file h2,.file h3,.career strong,.skills h3,.education h3{font-weight:520;letter-spacing:-.053em;line-height:1.04;text-wrap:balance}
