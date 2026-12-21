@@ -25,7 +25,7 @@ I manage the transfer of released item and manufacturing partner data from **Are
 
 ## Social
 
-[Email · revanthravi150@gmail.com](mailto:revanthravi150@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ravi-revanth239)
+[Email · revanthravi150@gmail.com](mailto:revanthravi150@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ravi-revanth239) · [GitHub](https://github.com/ravirevanthrr-source)
 
 ## Exploring the portfolio
 
