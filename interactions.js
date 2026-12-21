@@ -304,7 +304,7 @@ for (const button of document.querySelectorAll('.track-replay')) {
   });
 }
 
-const copyButton=document.querySelector('.copier'), email=document.querySelector('.mail a');
+const copyButton=document.querySelector('.copier'), email=document.querySelector('.mail a span');
 copyButton.addEventListener('click',async()=>{
   let copied=false;
   try{await navigator.clipboard.writeText(email.textContent);copied=true}
